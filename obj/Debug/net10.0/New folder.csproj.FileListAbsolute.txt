@@ -12,3 +12,4 @@ C:\Users\NGUYEN PHUONG LOAN\Downloads\New folder\obj\Debug\net10.0\refint\New fo
 C:\Users\NGUYEN PHUONG LOAN\Downloads\New folder\obj\Debug\net10.0\New folder.pdb
 C:\Users\NGUYEN PHUONG LOAN\Downloads\New folder\obj\Debug\net10.0\New folder.genruntimeconfig.cache
 C:\Users\NGUYEN PHUONG LOAN\Downloads\New folder\obj\Debug\net10.0\ref\New folder.dll
+C:\Users\NGUYEN PHUONG LOAN\Downloads\New folder\obj\Debug\net10.0\New folder.sourcelink.json
