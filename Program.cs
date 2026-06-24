@@ -47,4 +47,48 @@ class Program
                 break;
         }
     }
+
+    
+
+    static void Main()
+    {
+        Console.Write("Nhập một số từ 1 đến 10: ");
+        int n = int.Parse(Console.ReadLine());
+
+        if (n >= 1 && n <= 10)
+        {
+            Console.WriteLine("Bảng cửu chương của " + n + ":");
+
+            for (int i = 1; i <= 10; i++)
+            {
+                Console.WriteLine(n + " x " + i + " = " + (n * i));
+            }
+        }
+        else
+        {
+            Console.WriteLine("Vui lòng nhập số từ 1 đến 10!");
+        }
+    }
+
+
+    
+
+    static void Main()
+    {
+        Console.Write("Nhập chiều cao h: ");
+        int h = int.Parse(Console.ReadLine());
+
+        // Vòng lặp ngoài: số dòng
+        for (int i = 1; i <= h; i++)
+        {
+            // Vòng lặp trong: in dấu * trên mỗi dòng
+            for (int j = 1; j <= i; j++)
+            {
+                Console.Write("*");
+            }
+
+            // Xuống dòng sau khi in xong một hàng
+            Console.WriteLine();
+        }
+    }
 }
